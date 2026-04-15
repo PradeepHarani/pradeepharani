@@ -1,16 +1,32 @@
 ## Hi there 👋
 
-<!--
-**PradeepHarani/pradeepharani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Pradeep 👋
 
-Here are some ideas to get you started:
+🎯 Aspiring Data Analyst  
+🎓 Electrical & Electronics Graduate  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+I’m transitioning into Data Analytics and enjoy working with data to solve real-world problems.  
+I build projects using Python, SQL, and Power BI to analyze data and create insights.
+
+---
+
+## Skills
+- Python (Pandas, NumPy)
+- SQL (MySQL)
+- Power BI
+- Excel
+
+---
+
+## Projects
+- 📊 Online Retail Data Analysis (Python)  
+- 📊 E-commerce Analysis (SQL + Power BI)
+
+---
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/pradeep-harani-b861952b6/  
+- GitHub: https://github.com/PradeepHarani
